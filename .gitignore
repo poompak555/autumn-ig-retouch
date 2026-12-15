@@ -24,6 +24,8 @@
 *.pef
 *.srw
 photo_params*.json
+# except the README preview images (resized, sRGB, all metadata stripped)
+!docs/preview/*.jpg
 params*.json
 
 # Python

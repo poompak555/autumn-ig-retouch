@@ -6,6 +6,16 @@ detail and shadow depth, golden yellows, natural greens, teal water and a clean 
 
 Colour and tone only. Nothing is generated, added or removed.
 
+## Preview
+
+Straight out of the script with the default look, from iPhone photos (left: original, right: retouched).
+
+![Leaf-covered path, before and after](docs/preview/leaf_path.jpg)
+
+![Kinkaku-ji, before and after](docs/preview/kinkakuji.jpg)
+
+![Kiyomizu-dera, before and after](docs/preview/kiyomizu.jpg)
+
 ## Features
 
 - **Scene-aware.** Each photo is scored first: foliage gets the full look; city streets, people,
