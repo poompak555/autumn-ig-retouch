@@ -1,0 +1,40 @@
+# Photos and per-photo settings stay local: they carry EXIF (GPS, camera, dates) and file names
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
+*.heic
+*.HEIC
+*.heif
+*.HEIF
+*.webp
+*.tif
+*.tiff
+*.dng
+*.DNG
+*.cr2
+*.cr3
+*.nef
+*.arw
+*.raf
+*.orf
+*.rw2
+*.pef
+*.srw
+photo_params*.json
+params*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
